@@ -1,0 +1,24 @@
+[remap]
+
+importer="wav"
+type="AudioStreamWAV"
+uid="uid://bq1o5fpexhfsn"
+path="res://.godot/imported/sci_fi_select_big.wav-af440eba0d2a6baf5faaa0f9f8f5307c.sample"
+
+[deps]
+
+source_file="res://moosicks/2d musix/UI/sci_fi_select_big.wav"
+dest_files=["res://.godot/imported/sci_fi_select_big.wav-af440eba0d2a6baf5faaa0f9f8f5307c.sample"]
+
+[params]
+
+force/8_bit=false
+force/mono=false
+force/max_rate=false
+force/max_rate_hz=44100
+edit/trim=false
+edit/normalize=false
+edit/loop_mode=0
+edit/loop_begin=0
+edit/loop_end=-1
+compress/mode=2

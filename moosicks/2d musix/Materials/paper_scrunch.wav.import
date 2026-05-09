@@ -1,0 +1,24 @@
+[remap]
+
+importer="wav"
+type="AudioStreamWAV"
+uid="uid://bsve2vrmkq4tv"
+path="res://.godot/imported/paper_scrunch.wav-16b62487839cc491b5496cab3b342a9e.sample"
+
+[deps]
+
+source_file="res://moosicks/2d musix/Materials/paper_scrunch.wav"
+dest_files=["res://.godot/imported/paper_scrunch.wav-16b62487839cc491b5496cab3b342a9e.sample"]
+
+[params]
+
+force/8_bit=false
+force/mono=false
+force/max_rate=false
+force/max_rate_hz=44100
+edit/trim=false
+edit/normalize=false
+edit/loop_mode=0
+edit/loop_begin=0
+edit/loop_end=-1
+compress/mode=2

@@ -1,0 +1,24 @@
+[remap]
+
+importer="wav"
+type="AudioStreamWAV"
+uid="uid://djgg43pw6751n"
+path="res://.godot/imported/ghost.wav-b27870f2bdb1f146912642f56c27addf.sample"
+
+[deps]
+
+source_file="res://moosicks/2d musix/Retro/ghost.wav"
+dest_files=["res://.godot/imported/ghost.wav-b27870f2bdb1f146912642f56c27addf.sample"]
+
+[params]
+
+force/8_bit=false
+force/mono=false
+force/max_rate=false
+force/max_rate_hz=44100
+edit/trim=false
+edit/normalize=false
+edit/loop_mode=0
+edit/loop_begin=0
+edit/loop_end=-1
+compress/mode=2

@@ -1,0 +1,24 @@
+[remap]
+
+importer="wav"
+type="AudioStreamWAV"
+uid="uid://c6gar5w3t4ydv"
+path="res://.godot/imported/crunch_splat_2.wav-1968f476559f67b0bb31a4de2e84532b.sample"
+
+[deps]
+
+source_file="res://moosicks/2d musix/Combat and Gore/crunch_splat_2.wav"
+dest_files=["res://.godot/imported/crunch_splat_2.wav-1968f476559f67b0bb31a4de2e84532b.sample"]
+
+[params]
+
+force/8_bit=false
+force/mono=false
+force/max_rate=false
+force/max_rate_hz=44100
+edit/trim=false
+edit/normalize=false
+edit/loop_mode=0
+edit/loop_begin=0
+edit/loop_end=-1
+compress/mode=2

@@ -1,0 +1,24 @@
+[remap]
+
+importer="wav"
+type="AudioStreamWAV"
+uid="uid://drjbtlcpcxmsx"
+path="res://.godot/imported/coins_gather_medium.wav-dce4a3a43295d78aa2a406da3c07b134.sample"
+
+[deps]
+
+source_file="res://moosicks/2d musix/Items/coins_gather_medium.wav"
+dest_files=["res://.godot/imported/coins_gather_medium.wav-dce4a3a43295d78aa2a406da3c07b134.sample"]
+
+[params]
+
+force/8_bit=false
+force/mono=false
+force/max_rate=false
+force/max_rate_hz=44100
+edit/trim=false
+edit/normalize=false
+edit/loop_mode=0
+edit/loop_begin=0
+edit/loop_end=-1
+compress/mode=2

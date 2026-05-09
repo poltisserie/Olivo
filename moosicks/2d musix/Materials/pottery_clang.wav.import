@@ -1,0 +1,24 @@
+[remap]
+
+importer="wav"
+type="AudioStreamWAV"
+uid="uid://cd6tp4iefoqne"
+path="res://.godot/imported/pottery_clang.wav-0cda0f1ff3237b5f667b16c8eb6ff880.sample"
+
+[deps]
+
+source_file="res://moosicks/2d musix/Materials/pottery_clang.wav"
+dest_files=["res://.godot/imported/pottery_clang.wav-0cda0f1ff3237b5f667b16c8eb6ff880.sample"]
+
+[params]
+
+force/8_bit=false
+force/mono=false
+force/max_rate=false
+force/max_rate_hz=44100
+edit/trim=false
+edit/normalize=false
+edit/loop_mode=0
+edit/loop_begin=0
+edit/loop_end=-1
+compress/mode=2

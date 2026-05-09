@@ -1,0 +1,24 @@
+[remap]
+
+importer="wav"
+type="AudioStreamWAV"
+uid="uid://bvuge7ig68wb6"
+path="res://.godot/imported/foley_footstep_carpet_2.wav-3769a5535876bf912c1bebb2b8043cb9.sample"
+
+[deps]
+
+source_file="res://moosicks/2d musix/Footsteps/foley_footstep_carpet_2.wav"
+dest_files=["res://.godot/imported/foley_footstep_carpet_2.wav-3769a5535876bf912c1bebb2b8043cb9.sample"]
+
+[params]
+
+force/8_bit=false
+force/mono=false
+force/max_rate=false
+force/max_rate_hz=44100
+edit/trim=false
+edit/normalize=false
+edit/loop_mode=0
+edit/loop_begin=0
+edit/loop_end=-1
+compress/mode=2

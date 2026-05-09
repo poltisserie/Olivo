@@ -1,0 +1,19 @@
+[remap]
+
+importer="oggvorbisstr"
+type="AudioStreamOggVorbis"
+uid="uid://c0q171tj4chgr"
+path="res://.godot/imported/Three Red Hearts - Pixel War 1.ogg-e001ca31b173b136c33eb29cddc7cae4.oggvorbisstr"
+
+[deps]
+
+source_file="res://moosicks/2d musix/Three Red Hearts - Pixel War 1.ogg"
+dest_files=["res://.godot/imported/Three Red Hearts - Pixel War 1.ogg-e001ca31b173b136c33eb29cddc7cae4.oggvorbisstr"]
+
+[params]
+
+loop=false
+loop_offset=0
+bpm=0
+beat_count=0
+bar_beats=4

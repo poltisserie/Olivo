@@ -1,0 +1,24 @@
+[remap]
+
+importer="wav"
+type="AudioStreamWAV"
+uid="uid://ckifys1c3ow8s"
+path="res://.godot/imported/toggle_on.wav-2ef991a901545d16207a4170cf5a51c0.sample"
+
+[deps]
+
+source_file="res://moosicks/2d musix/UI/toggle_on.wav"
+dest_files=["res://.godot/imported/toggle_on.wav-2ef991a901545d16207a4170cf5a51c0.sample"]
+
+[params]
+
+force/8_bit=false
+force/mono=false
+force/max_rate=false
+force/max_rate_hz=44100
+edit/trim=false
+edit/normalize=false
+edit/loop_mode=0
+edit/loop_begin=0
+edit/loop_end=-1
+compress/mode=2

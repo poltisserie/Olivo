@@ -1,0 +1,24 @@
+[remap]
+
+importer="wav"
+type="AudioStreamWAV"
+uid="uid://cxq8snjgefgen"
+path="res://.godot/imported/Wind2.wav-41f996c91195c0aefd68c130df31ee42.sample"
+
+[deps]
+
+source_file="res://bg n assets/Ninja Adventure - Asset Pack/Audio/Sounds/Ambient/Wind2.wav"
+dest_files=["res://.godot/imported/Wind2.wav-41f996c91195c0aefd68c130df31ee42.sample"]
+
+[params]
+
+force/8_bit=false
+force/mono=false
+force/max_rate=false
+force/max_rate_hz=44100
+edit/trim=false
+edit/normalize=false
+edit/loop_mode=0
+edit/loop_begin=0
+edit/loop_end=-1
+compress/mode=2

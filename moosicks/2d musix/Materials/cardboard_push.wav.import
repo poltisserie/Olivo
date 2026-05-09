@@ -1,0 +1,24 @@
+[remap]
+
+importer="wav"
+type="AudioStreamWAV"
+uid="uid://i13fq6f8d0qi"
+path="res://.godot/imported/cardboard_push.wav-f657389d8bb84722736b92696e0431af.sample"
+
+[deps]
+
+source_file="res://moosicks/2d musix/Materials/cardboard_push.wav"
+dest_files=["res://.godot/imported/cardboard_push.wav-f657389d8bb84722736b92696e0431af.sample"]
+
+[params]
+
+force/8_bit=false
+force/mono=false
+force/max_rate=false
+force/max_rate_hz=44100
+edit/trim=false
+edit/normalize=false
+edit/loop_mode=0
+edit/loop_begin=0
+edit/loop_end=-1
+compress/mode=2

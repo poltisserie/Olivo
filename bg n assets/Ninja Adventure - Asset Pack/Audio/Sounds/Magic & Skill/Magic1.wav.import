@@ -1,0 +1,24 @@
+[remap]
+
+importer="wav"
+type="AudioStreamWAV"
+uid="uid://dq5wqw7d867v4"
+path="res://.godot/imported/Magic1.wav-49410f14fa324c23e46d75aeef8e62bb.sample"
+
+[deps]
+
+source_file="res://bg n assets/Ninja Adventure - Asset Pack/Audio/Sounds/Magic & Skill/Magic1.wav"
+dest_files=["res://.godot/imported/Magic1.wav-49410f14fa324c23e46d75aeef8e62bb.sample"]
+
+[params]
+
+force/8_bit=false
+force/mono=false
+force/max_rate=false
+force/max_rate_hz=44100
+edit/trim=false
+edit/normalize=false
+edit/loop_mode=0
+edit/loop_begin=0
+edit/loop_end=-1
+compress/mode=2

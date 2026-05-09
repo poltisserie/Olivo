@@ -1,0 +1,19 @@
+[remap]
+
+importer="oggvorbisstr"
+type="AudioStreamOggVorbis"
+uid="uid://dxuurcwhurny5"
+path="res://.godot/imported/31 - Sunny.ogg-cba3229e3b88cd31e211fc3eeaccfc2b.oggvorbisstr"
+
+[deps]
+
+source_file="res://bg n assets/Ninja Adventure - Asset Pack/Audio/Musics/31 - Sunny.ogg"
+dest_files=["res://.godot/imported/31 - Sunny.ogg-cba3229e3b88cd31e211fc3eeaccfc2b.oggvorbisstr"]
+
+[params]
+
+loop=false
+loop_offset=0
+bpm=0
+beat_count=0
+bar_beats=4

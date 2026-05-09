@@ -1,0 +1,24 @@
+[remap]
+
+importer="wav"
+type="AudioStreamWAV"
+uid="uid://cxrfv30fkgp3q"
+path="res://.godot/imported/vibraphone_level_start.wav-0bf2c50a139637f0ce7128ba3a495d57.sample"
+
+[deps]
+
+source_file="res://sfx/Musical Effects/vibraphone_level_start.wav"
+dest_files=["res://.godot/imported/vibraphone_level_start.wav-0bf2c50a139637f0ce7128ba3a495d57.sample"]
+
+[params]
+
+force/8_bit=false
+force/mono=false
+force/max_rate=false
+force/max_rate_hz=44100
+edit/trim=false
+edit/normalize=false
+edit/loop_mode=0
+edit/loop_begin=0
+edit/loop_end=-1
+compress/mode=2

@@ -1,0 +1,24 @@
+[remap]
+
+importer="wav"
+type="AudioStreamWAV"
+uid="uid://cbr371wind8y3"
+path="res://.godot/imported/man_8.wav-c7755777bc8f6a8917c192f4cb430e1f.sample"
+
+[deps]
+
+source_file="res://moosicks/2d musix/Human/man_8.wav"
+dest_files=["res://.godot/imported/man_8.wav-c7755777bc8f6a8917c192f4cb430e1f.sample"]
+
+[params]
+
+force/8_bit=false
+force/mono=false
+force/max_rate=false
+force/max_rate_hz=44100
+edit/trim=false
+edit/normalize=false
+edit/loop_mode=0
+edit/loop_begin=0
+edit/loop_end=-1
+compress/mode=2

@@ -1,0 +1,24 @@
+[remap]
+
+importer="wav"
+type="AudioStreamWAV"
+uid="uid://c1ym0tw1re8oq"
+path="res://.godot/imported/grand_piano_negative_long.wav-011dfad7fa0311022f4621e87c78eb28.sample"
+
+[deps]
+
+source_file="res://moosicks/2d musix/Musical Effects/grand_piano_negative_long.wav"
+dest_files=["res://.godot/imported/grand_piano_negative_long.wav-011dfad7fa0311022f4621e87c78eb28.sample"]
+
+[params]
+
+force/8_bit=false
+force/mono=false
+force/max_rate=false
+force/max_rate_hz=44100
+edit/trim=false
+edit/normalize=false
+edit/loop_mode=0
+edit/loop_begin=0
+edit/loop_end=-1
+compress/mode=2

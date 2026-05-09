@@ -1,0 +1,24 @@
+[remap]
+
+importer="wav"
+type="AudioStreamWAV"
+uid="uid://ce43afcypjidq"
+path="res://.godot/imported/Impact5.wav-5bbf50f3f5cca51fb220aa029cb09756.sample"
+
+[deps]
+
+source_file="res://bg n assets/Ninja Adventure - Asset Pack/Audio/Sounds/Hit & Impact/Impact5.wav"
+dest_files=["res://.godot/imported/Impact5.wav-5bbf50f3f5cca51fb220aa029cb09756.sample"]
+
+[params]
+
+force/8_bit=false
+force/mono=false
+force/max_rate=false
+force/max_rate_hz=44100
+edit/trim=false
+edit/normalize=false
+edit/loop_mode=0
+edit/loop_begin=0
+edit/loop_end=-1
+compress/mode=2

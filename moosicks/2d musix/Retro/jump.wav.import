@@ -1,0 +1,24 @@
+[remap]
+
+importer="wav"
+type="AudioStreamWAV"
+uid="uid://68jl1r6bmme"
+path="res://.godot/imported/jump.wav-c44116ff6008087308918f560d3b53a3.sample"
+
+[deps]
+
+source_file="res://moosicks/2d musix/Retro/jump.wav"
+dest_files=["res://.godot/imported/jump.wav-c44116ff6008087308918f560d3b53a3.sample"]
+
+[params]
+
+force/8_bit=false
+force/mono=false
+force/max_rate=false
+force/max_rate_hz=44100
+edit/trim=false
+edit/normalize=false
+edit/loop_mode=0
+edit/loop_begin=0
+edit/loop_end=-1
+compress/mode=2

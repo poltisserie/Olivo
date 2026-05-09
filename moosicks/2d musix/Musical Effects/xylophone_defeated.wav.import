@@ -1,0 +1,24 @@
+[remap]
+
+importer="wav"
+type="AudioStreamWAV"
+uid="uid://cd2mdgeeujdrq"
+path="res://.godot/imported/xylophone_defeated.wav-6c1dd181e82d8988d7e081b21c0e8651.sample"
+
+[deps]
+
+source_file="res://moosicks/2d musix/Musical Effects/xylophone_defeated.wav"
+dest_files=["res://.godot/imported/xylophone_defeated.wav-6c1dd181e82d8988d7e081b21c0e8651.sample"]
+
+[params]
+
+force/8_bit=false
+force/mono=false
+force/max_rate=false
+force/max_rate_hz=44100
+edit/trim=false
+edit/normalize=false
+edit/loop_mode=0
+edit/loop_begin=0
+edit/loop_end=-1
+compress/mode=2

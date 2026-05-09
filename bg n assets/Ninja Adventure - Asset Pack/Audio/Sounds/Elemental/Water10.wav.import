@@ -1,0 +1,24 @@
+[remap]
+
+importer="wav"
+type="AudioStreamWAV"
+uid="uid://dye7qxr8wt4yk"
+path="res://.godot/imported/Water10.wav-d3a199c90a106f653503ff58fd83de0d.sample"
+
+[deps]
+
+source_file="res://bg n assets/Ninja Adventure - Asset Pack/Audio/Sounds/Elemental/Water10.wav"
+dest_files=["res://.godot/imported/Water10.wav-d3a199c90a106f653503ff58fd83de0d.sample"]
+
+[params]
+
+force/8_bit=false
+force/mono=false
+force/max_rate=false
+force/max_rate_hz=44100
+edit/trim=false
+edit/normalize=false
+edit/loop_mode=0
+edit/loop_begin=0
+edit/loop_end=-1
+compress/mode=2

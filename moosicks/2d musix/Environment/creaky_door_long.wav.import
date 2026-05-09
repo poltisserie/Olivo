@@ -1,0 +1,24 @@
+[remap]
+
+importer="wav"
+type="AudioStreamWAV"
+uid="uid://30eocwrcb5l4"
+path="res://.godot/imported/creaky_door_long.wav-01ebd5c46ebb2c7bf0353b62a162585f.sample"
+
+[deps]
+
+source_file="res://moosicks/2d musix/Environment/creaky_door_long.wav"
+dest_files=["res://.godot/imported/creaky_door_long.wav-01ebd5c46ebb2c7bf0353b62a162585f.sample"]
+
+[params]
+
+force/8_bit=false
+force/mono=false
+force/max_rate=false
+force/max_rate_hz=44100
+edit/trim=false
+edit/normalize=false
+edit/loop_mode=0
+edit/loop_begin=0
+edit/loop_end=-1
+compress/mode=2

@@ -1,0 +1,24 @@
+[remap]
+
+importer="wav"
+type="AudioStreamWAV"
+uid="uid://dal65axup3fby"
+path="res://.godot/imported/cough_double.wav-76aad6c324063ecbb9e7c7cf5bb78538.sample"
+
+[deps]
+
+source_file="res://moosicks/2d musix/Human/cough_double.wav"
+dest_files=["res://.godot/imported/cough_double.wav-76aad6c324063ecbb9e7c7cf5bb78538.sample"]
+
+[params]
+
+force/8_bit=false
+force/mono=false
+force/max_rate=false
+force/max_rate_hz=44100
+edit/trim=false
+edit/normalize=false
+edit/loop_mode=0
+edit/loop_begin=0
+edit/loop_end=-1
+compress/mode=2

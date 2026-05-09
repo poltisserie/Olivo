@@ -1,0 +1,24 @@
+[remap]
+
+importer="wav"
+type="AudioStreamWAV"
+uid="uid://bmkhow5t6dqpp"
+path="res://.godot/imported/paper_move.wav-acfdc2e984e055efaaccf4a3de7ca6cf.sample"
+
+[deps]
+
+source_file="res://moosicks/2d musix/Materials/paper_move.wav"
+dest_files=["res://.godot/imported/paper_move.wav-acfdc2e984e055efaaccf4a3de7ca6cf.sample"]
+
+[params]
+
+force/8_bit=false
+force/mono=false
+force/max_rate=false
+force/max_rate_hz=44100
+edit/trim=false
+edit/normalize=false
+edit/loop_mode=0
+edit/loop_begin=0
+edit/loop_end=-1
+compress/mode=2

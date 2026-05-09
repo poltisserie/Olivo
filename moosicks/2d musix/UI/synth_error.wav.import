@@ -1,0 +1,24 @@
+[remap]
+
+importer="wav"
+type="AudioStreamWAV"
+uid="uid://brc4cs0a2y3uj"
+path="res://.godot/imported/synth_error.wav-bd365b4a21149056d4853fc573daec29.sample"
+
+[deps]
+
+source_file="res://moosicks/2d musix/UI/synth_error.wav"
+dest_files=["res://.godot/imported/synth_error.wav-bd365b4a21149056d4853fc573daec29.sample"]
+
+[params]
+
+force/8_bit=false
+force/mono=false
+force/max_rate=false
+force/max_rate_hz=44100
+edit/trim=false
+edit/normalize=false
+edit/loop_mode=0
+edit/loop_begin=0
+edit/loop_end=-1
+compress/mode=2

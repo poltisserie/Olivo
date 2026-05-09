@@ -1,0 +1,24 @@
+[remap]
+
+importer="wav"
+type="AudioStreamWAV"
+uid="uid://deva6jfawcku6"
+path="res://.godot/imported/stone_push_short.wav-f3e79896eb8b5bf031bb764a0cf9bba4.sample"
+
+[deps]
+
+source_file="res://moosicks/2d musix/Materials/stone_push_short.wav"
+dest_files=["res://.godot/imported/stone_push_short.wav-f3e79896eb8b5bf031bb764a0cf9bba4.sample"]
+
+[params]
+
+force/8_bit=false
+force/mono=false
+force/max_rate=false
+force/max_rate_hz=44100
+edit/trim=false
+edit/normalize=false
+edit/loop_mode=0
+edit/loop_begin=0
+edit/loop_end=-1
+compress/mode=2

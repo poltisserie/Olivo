@@ -1,0 +1,19 @@
+[remap]
+
+importer="oggvorbisstr"
+type="AudioStreamOggVorbis"
+uid="uid://wgmw4amsp60b"
+path="res://.godot/imported/Three Red Hearts - Save the City.ogg-0a7811dfc8e3b89f1819e19317d967fb.oggvorbisstr"
+
+[deps]
+
+source_file="res://moosicks/2d musix/Three Red Hearts - Save the City.ogg"
+dest_files=["res://.godot/imported/Three Red Hearts - Save the City.ogg-0a7811dfc8e3b89f1819e19317d967fb.oggvorbisstr"]
+
+[params]
+
+loop=false
+loop_offset=0
+bpm=0
+beat_count=0
+bar_beats=4

@@ -1,0 +1,19 @@
+[remap]
+
+importer="oggvorbisstr"
+type="AudioStreamOggVorbis"
+uid="uid://ldwiwtx45ymb"
+path="res://.godot/imported/Three Red Hearts - Penultimate.ogg-456e58e3db79e09422dadf1fad92c33d.oggvorbisstr"
+
+[deps]
+
+source_file="res://moosicks/2d musix/Three Red Hearts - Penultimate.ogg"
+dest_files=["res://.godot/imported/Three Red Hearts - Penultimate.ogg-456e58e3db79e09422dadf1fad92c33d.oggvorbisstr"]
+
+[params]
+
+loop=false
+loop_offset=0
+bpm=0
+beat_count=0
+bar_beats=4

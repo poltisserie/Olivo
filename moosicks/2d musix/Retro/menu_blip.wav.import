@@ -1,0 +1,24 @@
+[remap]
+
+importer="wav"
+type="AudioStreamWAV"
+uid="uid://bp6ybilq21o8i"
+path="res://.godot/imported/menu_blip.wav-1d150161ba52fe08c84b8e22e7bbac43.sample"
+
+[deps]
+
+source_file="res://moosicks/2d musix/Retro/menu_blip.wav"
+dest_files=["res://.godot/imported/menu_blip.wav-1d150161ba52fe08c84b8e22e7bbac43.sample"]
+
+[params]
+
+force/8_bit=false
+force/mono=false
+force/max_rate=false
+force/max_rate_hz=44100
+edit/trim=false
+edit/normalize=false
+edit/loop_mode=0
+edit/loop_begin=0
+edit/loop_end=-1
+compress/mode=2

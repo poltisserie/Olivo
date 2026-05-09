@@ -1,0 +1,24 @@
+[remap]
+
+importer="wav"
+type="AudioStreamWAV"
+uid="uid://d3fk50gbwxm7v"
+path="res://.godot/imported/razor_buzz.wav-7426c7a8fb20b6eaa117ce09f7f94d40.sample"
+
+[deps]
+
+source_file="res://moosicks/2d musix/Machines/razor_buzz.wav"
+dest_files=["res://.godot/imported/razor_buzz.wav-7426c7a8fb20b6eaa117ce09f7f94d40.sample"]
+
+[params]
+
+force/8_bit=false
+force/mono=false
+force/max_rate=false
+force/max_rate_hz=44100
+edit/trim=false
+edit/normalize=false
+edit/loop_mode=0
+edit/loop_begin=0
+edit/loop_end=-1
+compress/mode=2

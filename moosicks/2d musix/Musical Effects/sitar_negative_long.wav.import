@@ -1,0 +1,24 @@
+[remap]
+
+importer="wav"
+type="AudioStreamWAV"
+uid="uid://s8tu6q6lbbpl"
+path="res://.godot/imported/sitar_negative_long.wav-67abf8c88566cbc2d24d52a5e981d846.sample"
+
+[deps]
+
+source_file="res://moosicks/2d musix/Musical Effects/sitar_negative_long.wav"
+dest_files=["res://.godot/imported/sitar_negative_long.wav-67abf8c88566cbc2d24d52a5e981d846.sample"]
+
+[params]
+
+force/8_bit=false
+force/mono=false
+force/max_rate=false
+force/max_rate_hz=44100
+edit/trim=false
+edit/normalize=false
+edit/loop_mode=0
+edit/loop_begin=0
+edit/loop_end=-1
+compress/mode=2

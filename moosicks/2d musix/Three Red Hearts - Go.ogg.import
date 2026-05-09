@@ -1,0 +1,19 @@
+[remap]
+
+importer="oggvorbisstr"
+type="AudioStreamOggVorbis"
+uid="uid://3161n345877l"
+path="res://.godot/imported/Three Red Hearts - Go.ogg-825c6aa6061a37b6e9fe3768cb947250.oggvorbisstr"
+
+[deps]
+
+source_file="res://moosicks/2d musix/Three Red Hearts - Go.ogg"
+dest_files=["res://.godot/imported/Three Red Hearts - Go.ogg-825c6aa6061a37b6e9fe3768cb947250.oggvorbisstr"]
+
+[params]
+
+loop=false
+loop_offset=0
+bpm=0
+beat_count=0
+bar_beats=4

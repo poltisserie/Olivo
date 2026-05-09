@@ -1,0 +1,24 @@
+[remap]
+
+importer="wav"
+type="AudioStreamWAV"
+uid="uid://dss2vy2foidq4"
+path="res://.godot/imported/dice_grab.wav-c3484e0783fae9af159022d6a2059986.sample"
+
+[deps]
+
+source_file="res://sfx/Card and Board/dice_grab.wav"
+dest_files=["res://.godot/imported/dice_grab.wav-c3484e0783fae9af159022d6a2059986.sample"]
+
+[params]
+
+force/8_bit=false
+force/mono=false
+force/max_rate=false
+force/max_rate_hz=44100
+edit/trim=false
+edit/normalize=false
+edit/loop_mode=0
+edit/loop_begin=0
+edit/loop_end=-1
+compress/mode=2

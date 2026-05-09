@@ -1,0 +1,24 @@
+[remap]
+
+importer="wav"
+type="AudioStreamWAV"
+uid="uid://chfpwh8ofslgc"
+path="res://.godot/imported/belch_2.wav-3506dceb8698414174d53acf162be5f3.sample"
+
+[deps]
+
+source_file="res://moosicks/2d musix/Human/belch_2.wav"
+dest_files=["res://.godot/imported/belch_2.wav-3506dceb8698414174d53acf162be5f3.sample"]
+
+[params]
+
+force/8_bit=false
+force/mono=false
+force/max_rate=false
+force/max_rate_hz=44100
+edit/trim=false
+edit/normalize=false
+edit/loop_mode=0
+edit/loop_begin=0
+edit/loop_end=-1
+compress/mode=2

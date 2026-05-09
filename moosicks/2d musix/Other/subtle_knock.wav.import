@@ -1,0 +1,24 @@
+[remap]
+
+importer="wav"
+type="AudioStreamWAV"
+uid="uid://cekl70o7i4u4a"
+path="res://.godot/imported/subtle_knock.wav-f36c9caae76c0c1efc415885878d711d.sample"
+
+[deps]
+
+source_file="res://moosicks/2d musix/Other/subtle_knock.wav"
+dest_files=["res://.godot/imported/subtle_knock.wav-f36c9caae76c0c1efc415885878d711d.sample"]
+
+[params]
+
+force/8_bit=false
+force/mono=false
+force/max_rate=false
+force/max_rate_hz=44100
+edit/trim=false
+edit/normalize=false
+edit/loop_mode=0
+edit/loop_begin=0
+edit/loop_end=-1
+compress/mode=2

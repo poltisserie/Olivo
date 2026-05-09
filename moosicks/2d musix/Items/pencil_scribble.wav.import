@@ -1,0 +1,24 @@
+[remap]
+
+importer="wav"
+type="AudioStreamWAV"
+uid="uid://ddhn6aodvnqo4"
+path="res://.godot/imported/pencil_scribble.wav-f7bdc4093f7137ef3610f660d5c6bd43.sample"
+
+[deps]
+
+source_file="res://moosicks/2d musix/Items/pencil_scribble.wav"
+dest_files=["res://.godot/imported/pencil_scribble.wav-f7bdc4093f7137ef3610f660d5c6bd43.sample"]
+
+[params]
+
+force/8_bit=false
+force/mono=false
+force/max_rate=false
+force/max_rate_hz=44100
+edit/trim=false
+edit/normalize=false
+edit/loop_mode=0
+edit/loop_begin=0
+edit/loop_end=-1
+compress/mode=2

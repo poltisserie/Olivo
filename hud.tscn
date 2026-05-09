@@ -1,0 +1,91 @@
+[gd_scene format=3 uid="uid://cyxi16a6p8ll1"]
+
+[ext_resource type="Script" uid="uid://cmtm40cep4au3" path="res://hud.gd" id="1_37p78"]
+
+[sub_resource type="StyleBoxEmpty" id="StyleBoxEmpty_37p78"]
+
+[sub_resource type="InputEventAction" id="InputEventAction_37p78"]
+action = &"start_game"
+
+[sub_resource type="Shortcut" id="Shortcut_64ctp"]
+events = [SubResource("InputEventAction_37p78")]
+
+[node name="HUD" type="CanvasLayer" unique_id=818193778]
+script = ExtResource("1_37p78")
+
+[node name="Score" type="Label" parent="." unique_id=1217762535]
+anchors_preset = 5
+anchor_left = 0.5
+anchor_right = 0.5
+offset_left = -22.0
+offset_top = 27.0
+offset_right = 18.0
+offset_bottom = 115.0
+grow_horizontal = 2
+theme_override_colors/font_color = Color(0, 0, 0, 1)
+theme_override_font_sizes/font_size = 64
+text = "0"
+
+[node name="Message" type="Label" parent="." unique_id=1820110579]
+anchors_preset = 8
+anchor_left = 0.5
+anchor_top = 0.5
+anchor_right = 0.5
+anchor_bottom = 0.5
+offset_left = -221.0
+offset_top = -100.0
+offset_right = 232.0
+offset_bottom = 113.0
+grow_horizontal = 2
+grow_vertical = 2
+theme_override_colors/font_color = Color(1, 1, 1, 1)
+theme_override_colors/font_outline_color = Color(0, 0, 0, 1)
+theme_override_font_sizes/font_size = 44
+theme_override_styles/normal = SubResource("StyleBoxEmpty_37p78")
+text = "AVOID THE MOBS!"
+horizontal_alignment = 1
+vertical_alignment = 1
+autowrap_mode = 2
+
+[node name="StartBtn" type="Button" parent="." unique_id=77092253]
+anchors_preset = 7
+anchor_left = 0.5
+anchor_top = 1.0
+anchor_right = 0.5
+anchor_bottom = 1.0
+offset_left = -100.0
+offset_top = -170.0
+offset_right = 100.0
+offset_bottom = -70.0
+grow_horizontal = 2
+grow_vertical = 0
+theme_override_colors/font_color = Color(1, 1, 1, 1)
+theme_override_font_sizes/font_size = 40
+shortcut = SubResource("Shortcut_64ctp")
+text = "Ready"
+
+[node name="MessageTimer" type="Timer" parent="." unique_id=242218243]
+wait_time = 2.0
+one_shot = true
+
+[node name="LastScore" type="Label" parent="." unique_id=1972976276]
+visible = false
+offset_left = 188.0
+offset_top = 234.0
+offset_right = 285.0
+offset_bottom = 276.0
+
+[node name="HighScore" type="Label" parent="." unique_id=1482026071]
+visible = false
+anchors_preset = 5
+anchor_left = 0.5
+anchor_right = 0.5
+offset_left = -52.0
+offset_top = 197.0
+offset_right = 49.0
+offset_bottom = 220.0
+grow_horizontal = 2
+theme_override_font_sizes/font_size = 29
+
+[connection signal="pressed" from="StartBtn" to="." method="_on_start_btn_pressed"]
+[connection signal="timeout" from="MessageTimer" to="." method="_on_message_timer_timeout"]

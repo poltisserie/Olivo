@@ -1,0 +1,24 @@
+[remap]
+
+importer="wav"
+type="AudioStreamWAV"
+uid="uid://bhxcy7jud2a03"
+path="res://.godot/imported/foley_footstep_vinyl_2.wav-4c44ba4f020a47b6e0a37842c5c6c012.sample"
+
+[deps]
+
+source_file="res://moosicks/2d musix/Footsteps/foley_footstep_vinyl_2.wav"
+dest_files=["res://.godot/imported/foley_footstep_vinyl_2.wav-4c44ba4f020a47b6e0a37842c5c6c012.sample"]
+
+[params]
+
+force/8_bit=false
+force/mono=false
+force/max_rate=false
+force/max_rate_hz=44100
+edit/trim=false
+edit/normalize=false
+edit/loop_mode=0
+edit/loop_begin=0
+edit/loop_end=-1
+compress/mode=2

@@ -1,0 +1,24 @@
+[remap]
+
+importer="wav"
+type="AudioStreamWAV"
+uid="uid://dbht1y1wnw2c2"
+path="res://.godot/imported/chips_place_1.wav-76c903facc7fbc4f03c6c78c1d5faa99.sample"
+
+[deps]
+
+source_file="res://sfx/Card and Board/chips_place_1.wav"
+dest_files=["res://.godot/imported/chips_place_1.wav-76c903facc7fbc4f03c6c78c1d5faa99.sample"]
+
+[params]
+
+force/8_bit=false
+force/mono=false
+force/max_rate=false
+force/max_rate_hz=44100
+edit/trim=false
+edit/normalize=false
+edit/loop_mode=0
+edit/loop_begin=0
+edit/loop_end=-1
+compress/mode=2

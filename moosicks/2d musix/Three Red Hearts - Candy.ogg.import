@@ -1,0 +1,19 @@
+[remap]
+
+importer="oggvorbisstr"
+type="AudioStreamOggVorbis"
+uid="uid://d3tjqx7wppor"
+path="res://.godot/imported/Three Red Hearts - Candy.ogg-4b669dc775374a852297edba4db663bf.oggvorbisstr"
+
+[deps]
+
+source_file="res://moosicks/2d musix/Three Red Hearts - Candy.ogg"
+dest_files=["res://.godot/imported/Three Red Hearts - Candy.ogg-4b669dc775374a852297edba4db663bf.oggvorbisstr"]
+
+[params]
+
+loop=false
+loop_offset=0
+bpm=0
+beat_count=0
+bar_beats=4

@@ -1,0 +1,24 @@
+[remap]
+
+importer="wav"
+type="AudioStreamWAV"
+uid="uid://dsx6eh3rgrjyu"
+path="res://.godot/imported/door_close.wav-05f1b9e3bec0840d1eed6318b365a57b.sample"
+
+[deps]
+
+source_file="res://moosicks/2d musix/Environment/door_close.wav"
+dest_files=["res://.godot/imported/door_close.wav-05f1b9e3bec0840d1eed6318b365a57b.sample"]
+
+[params]
+
+force/8_bit=false
+force/mono=false
+force/max_rate=false
+force/max_rate_hz=44100
+edit/trim=false
+edit/normalize=false
+edit/loop_mode=0
+edit/loop_begin=0
+edit/loop_end=-1
+compress/mode=2

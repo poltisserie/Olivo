@@ -1,0 +1,24 @@
+[remap]
+
+importer="wav"
+type="AudioStreamWAV"
+uid="uid://dxppdobo7v4gt"
+path="res://.godot/imported/cardboard_box_close.wav-fe9fe50bd360f1e3ddb4d78454408aad.sample"
+
+[deps]
+
+source_file="res://moosicks/2d musix/Materials/cardboard_box_close.wav"
+dest_files=["res://.godot/imported/cardboard_box_close.wav-fe9fe50bd360f1e3ddb4d78454408aad.sample"]
+
+[params]
+
+force/8_bit=false
+force/mono=false
+force/max_rate=false
+force/max_rate_hz=44100
+edit/trim=false
+edit/normalize=false
+edit/loop_mode=0
+edit/loop_begin=0
+edit/loop_end=-1
+compress/mode=2

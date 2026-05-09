@@ -1,0 +1,24 @@
+[remap]
+
+importer="wav"
+type="AudioStreamWAV"
+uid="uid://cdv6qfhjobc3x"
+path="res://.godot/imported/clock_tock_only.wav-005a56605343692ec388574be3fd94ab.sample"
+
+[deps]
+
+source_file="res://moosicks/2d musix/Environment/clock_tock_only.wav"
+dest_files=["res://.godot/imported/clock_tock_only.wav-005a56605343692ec388574be3fd94ab.sample"]
+
+[params]
+
+force/8_bit=false
+force/mono=false
+force/max_rate=false
+force/max_rate_hz=44100
+edit/trim=false
+edit/normalize=false
+edit/loop_mode=0
+edit/loop_begin=0
+edit/loop_end=-1
+compress/mode=2

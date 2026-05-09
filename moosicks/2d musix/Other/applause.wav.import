@@ -1,0 +1,24 @@
+[remap]
+
+importer="wav"
+type="AudioStreamWAV"
+uid="uid://beoec4yp6omkk"
+path="res://.godot/imported/applause.wav-74b438c0c2a8f7db04911e911f3d4506.sample"
+
+[deps]
+
+source_file="res://moosicks/2d musix/Other/applause.wav"
+dest_files=["res://.godot/imported/applause.wav-74b438c0c2a8f7db04911e911f3d4506.sample"]
+
+[params]
+
+force/8_bit=false
+force/mono=false
+force/max_rate=false
+force/max_rate_hz=44100
+edit/trim=false
+edit/normalize=false
+edit/loop_mode=0
+edit/loop_begin=0
+edit/loop_end=-1
+compress/mode=2

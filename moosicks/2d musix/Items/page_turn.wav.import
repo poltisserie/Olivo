@@ -1,0 +1,24 @@
+[remap]
+
+importer="wav"
+type="AudioStreamWAV"
+uid="uid://c6j3upt7sbhk0"
+path="res://.godot/imported/page_turn.wav-ad17ec83aeeb58f5b81c515b1a244a54.sample"
+
+[deps]
+
+source_file="res://moosicks/2d musix/Items/page_turn.wav"
+dest_files=["res://.godot/imported/page_turn.wav-ad17ec83aeeb58f5b81c515b1a244a54.sample"]
+
+[params]
+
+force/8_bit=false
+force/mono=false
+force/max_rate=false
+force/max_rate_hz=44100
+edit/trim=false
+edit/normalize=false
+edit/loop_mode=0
+edit/loop_begin=0
+edit/loop_end=-1
+compress/mode=2

@@ -1,0 +1,24 @@
+[remap]
+
+importer="wav"
+type="AudioStreamWAV"
+uid="uid://gq223drjnqbg"
+path="res://.godot/imported/Fire2.wav-ce82f33e5912a70083e3c1e6363abc4f.sample"
+
+[deps]
+
+source_file="res://bg n assets/Ninja Adventure - Asset Pack/Audio/Sounds/Elemental/Fire2.wav"
+dest_files=["res://.godot/imported/Fire2.wav-ce82f33e5912a70083e3c1e6363abc4f.sample"]
+
+[params]
+
+force/8_bit=false
+force/mono=false
+force/max_rate=false
+force/max_rate_hz=44100
+edit/trim=false
+edit/normalize=false
+edit/loop_mode=0
+edit/loop_begin=0
+edit/loop_end=-1
+compress/mode=2

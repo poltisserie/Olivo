@@ -1,0 +1,24 @@
+[remap]
+
+importer="wav"
+type="AudioStreamWAV"
+uid="uid://hp62gx877weg"
+path="res://.godot/imported/vibraphone_negative_long.wav-d9b03d4e3719b925e15c208a214aa0c6.sample"
+
+[deps]
+
+source_file="res://moosicks/2d musix/Musical Effects/vibraphone_negative_long.wav"
+dest_files=["res://.godot/imported/vibraphone_negative_long.wav-d9b03d4e3719b925e15c208a214aa0c6.sample"]
+
+[params]
+
+force/8_bit=false
+force/mono=false
+force/max_rate=false
+force/max_rate_hz=44100
+edit/trim=false
+edit/normalize=false
+edit/loop_mode=0
+edit/loop_begin=0
+edit/loop_end=-1
+compress/mode=2

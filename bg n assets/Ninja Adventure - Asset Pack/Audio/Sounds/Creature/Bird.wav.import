@@ -1,0 +1,24 @@
+[remap]
+
+importer="wav"
+type="AudioStreamWAV"
+uid="uid://bvls6km8idaui"
+path="res://.godot/imported/Bird.wav-5a5b4802bbcf7d01f4c7ee5f0eb8def3.sample"
+
+[deps]
+
+source_file="res://bg n assets/Ninja Adventure - Asset Pack/Audio/Sounds/Creature/Bird.wav"
+dest_files=["res://.godot/imported/Bird.wav-5a5b4802bbcf7d01f4c7ee5f0eb8def3.sample"]
+
+[params]
+
+force/8_bit=false
+force/mono=false
+force/max_rate=false
+force/max_rate_hz=44100
+edit/trim=false
+edit/normalize=false
+edit/loop_mode=0
+edit/loop_begin=0
+edit/loop_end=-1
+compress/mode=2
